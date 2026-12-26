@@ -11,4 +11,6 @@ Welcome to my developer portfolio! This repository introduces me, highlights my 
 - [Interests](interests.md)
 - [Goals](goals.md)
 
-> **Before submitting:** Replace every bracketed placeholder with your own information and update the links if you rename any files.
+> **GitHub:** [HarshNaithani](https://github.com/HarshNaithani)
+
+> **Before submitting:** Replace the remaining bracketed placeholders with accurate personal information.

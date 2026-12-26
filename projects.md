@@ -7,7 +7,7 @@ Here are projects I have completed and ideas I would like to develop. Replace th
 ### Developer Portfolio
 - **Description:** A collection of Markdown pages introducing my background, skills, interests, and goals.
 - **Tools:** Git, GitHub, Markdown
-- **Repository:** [Add project link after publishing]
+- **Repository:** https://github.com/HarshNaithani/my-portfolio
 
 ## Ideas to build
 
