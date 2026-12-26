@@ -1,0 +1,8 @@
+# Local notes and temporary files
+notes.txt
+*.tmp
+
+# Common editor / operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
